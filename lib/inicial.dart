@@ -35,6 +35,7 @@ class _InicialState extends State<Inicial> {
     });
   }
 
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
@@ -56,7 +57,7 @@ class _InicialState extends State<Inicial> {
                   leading: Icon(Icons.assignment_rounded),
                   title: Text(produtoCorrente.descricao),
                   subtitle: Text(
-                    "Produto: ${produtoCorrente.descricao}\n Categoria: ${produtoCorrente.categoria} \n Valor: ${produtoCorrente.preco}",
+                    "Produto: ${produtoCorrente.descricao}\nCategoria: ${produtoCorrente.categoria}\nValor: ${produtoCorrente.preco}",
                   ),
                   trailing: Text(index.toString()),
                 ),
@@ -64,20 +65,6 @@ class _InicialState extends State<Inicial> {
             },
           ),
         ),
-      ),
-      floatingActionButton: FloatingActionButton(
-        onPressed: () {
-          Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (context) {
-                consultaProdutos();
-                return CadastroProdutos();
-              },
-            ),
-          );
-        },
-        tooltip: 'Adicionar',
-        child: const Icon(Icons.add),
       ),
     );
   }

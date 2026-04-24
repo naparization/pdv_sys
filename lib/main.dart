@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:pdv_sys/inicial.dart';
+import 'package:pdv_sys/tela_login.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 void main() async {
@@ -39,7 +39,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Inicial(),
+      home: TelaLogin(),
     );
   }
 }
@@ -63,7 +63,7 @@ class MyHomePage extends StatefulWidget {
 }
 
 class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
+  final int _counter = 0;
 
   @override
   Widget build(BuildContext context) {
